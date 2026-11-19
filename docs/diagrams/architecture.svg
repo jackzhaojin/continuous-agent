@@ -32,7 +32,7 @@
   <text x="56" y="460" font-size="11.5" fill="#3d444d">Discord: completion / blocked, out</text>
   <text x="56" y="478" font-size="11.5" fill="#3d444d">feature-flagged, off by default</text>
 
-  <rect x="40" y="500" width="270" height="122" rx="10" fill="#fff0f0" stroke="#cf222e" stroke-width="1.5"/>
+  <rect x="40" y="500" width="270" height="130" rx="10" fill="#fff0f0" stroke="#cf222e" stroke-width="1.5"/>
   <text x="56" y="526" font-size="14" fill="#a40e26" font-weight="700">Constitution - 8 hard limits</text>
   <text x="56" y="548" font-size="11.5" fill="#86303a">$20/mo cap · no deletes · no publish</text>
   <text x="56" y="566" font-size="11.5" fill="#86303a">no key exposure · no access widening</text>
@@ -136,16 +136,16 @@
 
   <!-- ===================== FLOW ARROWS ===================== -->
   <line x1="312" y1="182" x2="328" y2="182" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="320" y="170" font-size="10.5" fill="#57606a" text-anchor="middle">select</text>
+  <text x="324" y="175" font-size="10.5" fill="#57606a" transform="rotate(-90 324 175)">select</text>
   <line x1="328" y1="321" x2="312" y2="321" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
-  <text x="320" y="309" font-size="10.5" fill="#57606a" text-anchor="middle">block / answer</text>
+  <text x="324" y="314" font-size="10.5" fill="#57606a" transform="rotate(-90 324 314)">block / answer</text>
   <line x1="328" y1="440" x2="312" y2="440" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="320" y="428" font-size="10.5" fill="#57606a" text-anchor="middle">notify</text>
+  <text x="324" y="433" font-size="10.5" fill="#57606a" transform="rotate(-90 324 433)">notify</text>
 
   <line x1="932" y1="360" x2="948" y2="360" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="940" y="348" font-size="10.5" fill="#57606a" text-anchor="middle">spawn</text>
+  <text x="944" y="353" font-size="10.5" fill="#57606a" transform="rotate(-90 944 353)">spawn</text>
   <line x1="932" y1="560" x2="948" y2="560" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
-  <text x="940" y="548" font-size="10.5" fill="#57606a" text-anchor="middle">memory</text>
+  <text x="944" y="553" font-size="10.5" fill="#57606a" transform="rotate(-90 944 553)">memory</text>
   <path d="M 1095 266 L 1095 278" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
   <text x="1108" y="276" font-size="10.5" fill="#57606a">cognition</text>
 

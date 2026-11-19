@@ -8,7 +8,7 @@ paths:
 ## Worker Spawner (`worker-spawner.ts`)
 
 - Spawns Claude Agent SDK sessions with `query()` from `@anthropic-ai/claude-agent-sdk`
-- 30-minute wall-clock timeout per worker
+- 45-minute wall-clock timeout per worker (`WORKER_TIMEOUT_MS`, default 2700000)
 - Copies `.env.worker` to `ai-sandbox/.env` (centralized, not per-project)
 - Copies `.env.app` to `ai-sandbox/.env.app` if it exists
 - Validates no executive-tier keys leaked into worker env
