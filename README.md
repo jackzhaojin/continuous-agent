@@ -8,6 +8,10 @@ Most coding agents are reactive: you prompt, they respond. This agent flips the 
 
 The result is a coding agent that operates more like a junior developer with a task board than a chatbot waiting for instructions.
 
+![AI using AI using AI - a coding agent that runs other coding agents](docs/diagrams/ai-using-ai.svg)
+
+*AI using AI using AI: the executive loop (an AI) spawns coding workers (each an AI) whose cognition is a vendor model (an AI) - and the agent even rewrites its own code through self-enhancement subagents. More in [docs/diagrams/](docs/diagrams/).*
+
 ## Technical Highlights
 
 For architecture deep dives, code walkthroughs, and talk prep, see the [Technical Highlights](docs/technical-highlights/) -- 7 highlights covering the executive brain, multi-vendor worker execution, and the self-correcting feedback loop, organized by version starting with [v2.1](docs/technical-highlights/2.1/).
@@ -40,6 +44,8 @@ Check Inbox -> Health Check -> Process Inputs -> Select Work -> Execute -> Valid
 
 Each iteration selects the highest-priority unblocked goal, spawns an isolated coding worker to execute it, validates the output with deterministic verifiers, and immediately picks up the next goal. It sleeps only when the queue is empty.
 
+![The executive loop - one iteration, then again, forever](docs/diagrams/executive-loop.svg)
+
 ### Work Hierarchy
 
 ```
@@ -62,6 +68,8 @@ The codebase enforces a strict separation:
 | **Deterministic** | `src/deterministic/` | Mechanical ops -- file I/O, health checks, state updates |
 | **Core** | `src/core/` | Loop orchestration, types, logging |
 | **Identity** | `src/identity/` | Communication -- Gmail inbox, Discord notifications |
+
+![Architecture - two repos, three layers, many vendors](docs/diagrams/architecture.svg)
 
 ### Two-Repository Design
 
